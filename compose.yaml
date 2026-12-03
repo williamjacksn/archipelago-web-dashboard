@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    environment:
+      AP_CONFIG: /app/config/config.toml
+    image: ghcr.io/williamjacksn/archipelago-web-dashboard
+    ports:
+      - 8080:8080
+    volumes:
+      - ./.local/config:/app/config
