@@ -46,16 +46,12 @@ export default function Hero({ seed, totalChecked, totalLocations, slots, hints,
       })()}
       <Decoration />
       <div className="relative z-10 mx-auto max-w-[1200px] px-4 sm:px-6 py-12 sm:py-20 lg:py-28">
-        <div className="text-caption-up uppercase text-brand-purple-300">{t("hero.kicker")}</div>
         <h1 className="mt-4 text-display-md sm:text-display-xl lg:text-display-mega text-onDark">{config.branding.hero_title || "Archipelago"}</h1>
         <p className="mt-5 max-w-xl text-body-md sm:text-subtitle text-onDarkMuted">{t("hero.intro")}</p>
 
         <div className="mt-8 sm:mt-12 rounded-lg border hair bg-canvas p-4 sm:p-6 shadow-mockup">
           <div className="mb-4 flex items-center gap-1.5">
-            <span className="dot bg-semantic-error/70" />
-            <span className="dot bg-brand-yellow" />
-            <span className="dot bg-semantic-success/70" />
-            <span className="ml-2 font-mono text-code text-stone">archipelago / dashboard</span>
+            <span className="ml-2 font-mono text-code text-stone">Overview</span>
           </div>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <Pane label={t("hero.pane.world")} tint="lavender">

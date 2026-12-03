@@ -13,7 +13,6 @@ import Admin from "./pages/Admin";
 import { LanguageProvider, useT } from "./i18n";
 import { ThemeProvider } from "./theme";
 import { ConfigProvider, useConfig } from "./config";
-import { MAINTAINER_LINKS, SocialLinks } from "./components/SocialLinks";
 import DemoBanner from "./demo/DemoBanner";
 
 function Footer() {
@@ -25,11 +24,6 @@ function Footer() {
         <div className="flex flex-col sm:flex-row sm:justify-between gap-2 text-center sm:text-left">
           <span className="text-steel">{config.footer.left || t("footer.left")}</span>
           <span className="text-steel">{config.footer.right || t("footer.right")}</span>
-        </div>
-        {/* Maintainer links: the only socials shown, baked in, not configurable */}
-        <div className="flex items-center gap-3 text-steel">
-          <span className="text-caption-up uppercase tracking-wider">{t("footer.report")}</span>
-          <SocialLinks links={MAINTAINER_LINKS} />
         </div>
       </div>
     </footer>
